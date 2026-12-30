@@ -6,7 +6,7 @@
 |---|---|
 | 👨‍🎓 Họ và tên | Lại Hữu Phúc |
 | 🆔 MSSV | 0024419306 |
-| 📚 Mã học phần | IN4203 |
+| 📚 Mã học phần | IN420308 |
 | 📖 Môn học | Lập trình cho thiết bị di động |
 | 📝 Đề kiểm tra | Đề số 01 |
 | 💻 Công nghệ | React Native, TypeScript, Expo |
